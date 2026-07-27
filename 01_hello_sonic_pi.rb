@@ -58,6 +58,6 @@ sleep 0.5
 play 60  # C
 play 64  # E
 play 67  # G
-sleep 1
+sleep 5  # Sustain for 5 seconds
 
 puts "Extended melody with peak, descend 5, ascend 2, descend 3, and C major chord!"

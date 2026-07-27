@@ -54,4 +54,10 @@ sleep 0.5
 play 63  # D#
 sleep 0.5
 
-puts "Extended melody with peak, descend 5, ascend 2, descend 3!"
+# Final chord - C major (resolves the melody)
+play 60  # C
+play 64  # E
+play 67  # G
+sleep 1
+
+puts "Extended melody with peak, descend 5, ascend 2, descend 3, and C major chord!"
